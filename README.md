@@ -35,6 +35,10 @@ The leaf services are deliberately narrow:
   obstructions.
 - `computer-graph-serialization-engineering-services-section` owns representation bindings.
 
+The `./presented-category` entry point admits diagrams as objects and
+morphisms. XML and graph serializers use this carrier before applying
+their format-specific projection.
+
 The dependency direction is therefore engineering → computer engineering →
 computer data engineering → computer content engineering → this section.
 No leaf service needs to recreate the content type or a second engine.
